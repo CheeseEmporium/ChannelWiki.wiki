@@ -1,0 +1,1 @@
+every highly active member of the discord gets a personal chat channel. each is used for personal messages and shitposting, and have developed ownership over their own categories
