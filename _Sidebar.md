@@ -1,5 +1,5 @@
 * [Home](https://github.com/CheeseEmporium/ChannelWiki/wiki)
-* [Hisotry](Historical-timeline)
+* [History](Historical-timeline)
 * [Many-1-chats](Many---1-chats)
     * [Dans channel](Dan's-chat)
 * [Mystery Game Tournament Archive](Mystery-Game-Tournament-Archive)
