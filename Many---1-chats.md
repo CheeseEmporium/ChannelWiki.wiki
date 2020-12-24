@@ -25,8 +25,10 @@ Below are some of the specific topics, listed under the channels in which they a
 ## Goutham
 * Github Meta discussion
 * Anime and manga recommendations
+* Socks
 ## Kelly
 * Cats
+* Possums
 * Generally furry cute things
 ## Leo
 ## Matts
@@ -34,6 +36,7 @@ Below are some of the specific topics, listed under the channels in which they a
 * Arjun has been posting One Piece spoilers to Mikey and Nick
 ## Nicks
 ## Ogden
+* Skateboarding
 ## Other-tom
 ## Patrick
 ## Peter
