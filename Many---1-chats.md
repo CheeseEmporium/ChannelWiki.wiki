@@ -10,10 +10,6 @@ Below are some of the specific topics, listed under the channels in which they a
 * ive been asking questions about ball sports here but maybe thats stereotyping
 ## Coliln
 ## [Dan](Dan's-chat) 
-* over engineering things
-* flying animals
-* scaly animals
-* furless cute things
 ## Duane
 * battlestations
 * tech support
