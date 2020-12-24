@@ -9,7 +9,7 @@ Below are some of the specific topics, listed under the channels in which they a
 ## Brett
 * ive been asking questions about ball sports here but maybe thats stereotyping
 ## Coliln
-## Dan
+## [Dan](Dan's-chat) 
 * over engineering things
 * flying animals
 * scaly animals
