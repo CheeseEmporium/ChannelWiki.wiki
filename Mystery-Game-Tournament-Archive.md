@@ -44,3 +44,26 @@ https://challonge.com/uenc20rx
 - Loser's Round 7 - Oh My God (Arcade)
 - Grand Finals - Rival Megagun (PC)
 - Grand Finals Pt. 2 - Chatan Yarakuu Shanku - The Karate Tournament (Arcade)
+
+Template
+## Mystery Game Tournament {N}
+![poster]( )
+
+#### Bracket
+~~https://challonge.com/cheesesummer2020~~
+
+#### Games Played
+- Winner's Round 1 - 
+- Winner's Round 2 - 
+- Winner's Round 3 - 
+- Winner's Round 4 - 
+- Winner's Round 5 - 
+- Loser's Round 1 - 
+- Loser's Round 2 - 
+- Loser's Round 3 - 
+- Loser's Round 4 - 
+- Loser's Round 5 - 
+- Loser's Round 6 - 
+- Loser's Round 7 - 
+- Grand Finals - 
+- Grand Finals Pt. 2 - 
